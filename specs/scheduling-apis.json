@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "shortname": "scheduling-apis",
-  "collectedAt": "2026-11-23T00:17:51.584Z",
+  "collectedAt": "2026-11-30T00:18:22.589Z",
   "specUrl": "https://wicg.github.io/scheduling-apis/",
   "lastEdited": {
     "date": "2025-05-30",
@@ -30,7 +30,7 @@
     }
   },
   "github": {
-    "stars": 925,
+    "stars": 924,
     "starsUrl": "https://github.com/WICG/scheduling-apis/stargazers",
     "lastCommitDate": "2025-05-30"
   },
