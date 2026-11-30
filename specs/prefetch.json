@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "shortname": "prefetch",
-  "collectedAt": "2026-11-23T00:17:49.696Z",
+  "collectedAt": "2026-11-30T00:18:20.867Z",
   "specUrl": "https://wicg.github.io/nav-speculation/prefetch.html",
   "lastEdited": {
     "date": "2026-11-06",
@@ -40,7 +40,7 @@
     "url": "https://wpt.fyi/results?q=feature:speculation-rules"
   },
   "developerSignals": {
-    "votes": 35,
+    "votes": 36,
     "url": "https://github.com/web-platform-dx/developer-signals/issues/186"
   },
   "chromeStatus": {
