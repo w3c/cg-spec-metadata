@@ -3,7 +3,7 @@
     "shortname": "file-system-access",
     "specUrl": "https://wicg.github.io/file-system-access/",
     "repo": "WICG/file-system-access",
-    "collectedAt": "2026-11-30T00:18:19.053Z",
+    "collectedAt": "2026-12-07T00:17:25.110Z",
     "github": {
       "stars": 800,
       "forks": 72,
@@ -247,239 +247,18 @@
     "web_features_mapping": [
       "file-system-access",
       {
-        "wpt": {
-          "url": "https://wpt.fyi/results?q=feature:file-system-access"
-        },
-        "web-specs": [
-          {
-            "shortname": "file-system-access"
-          },
-          {
-            "shortname": "fs"
-          }
-        ],
-        "state-of-surveys": [
-          {
-            "name": "State of JS 2025",
-            "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
-            "question": "features",
-            "subQuestion": "browser_apis_pain_points",
-            "path": "dataAPI.surveys.state_of_js.js2025.features.browser_apis_pain_points.freeform.allEditions.1.buckets.1.nestedBuckets.0.nestedBuckets.0.nestedBuckets.0.entity"
-          },
-          {
-            "name": "State of JS 2024",
-            "url": "https://2024.stateofjs.com/en-US/features/#browser_apis_pain_points",
-            "question": "features",
-            "subQuestion": "browser_apis_pain_points",
-            "path": "dataAPI.surveys.state_of_js.js2024.features.browser_apis_pain_points.freeform.currentEdition.buckets.11.entity"
-          },
-          {
-            "name": "State of HTML 2026",
-            "url": "https://2026.stateofhtml.com/en-US/usage/#html_interoperability_features_features_only",
-            "question": "usage",
-            "subQuestion": "html_interoperability_features_features_only",
-            "path": "dataAPI.surveys.state_of_html.html2026.usage.html_interoperability_features_features_only.freeform.allEditions.0.buckets.6.entity"
-          },
-          {
-            "name": "State of HTML 2026",
-            "url": "https://2026.stateofhtml.com/en-US/usage/#html_interoperability_features",
-            "question": "usage",
-            "subQuestion": "html_interoperability_features",
-            "path": "dataAPI.surveys.state_of_html.html2026.usage.html_interoperability_features.freeform.allEditions.1.buckets.4.entity"
-          },
-          {
-            "name": "State of HTML 2026",
-            "url": "https://2026.stateofhtml.com/en-US/system_capabilities/#system_capabilities_pain_points_features",
-            "question": "system_capabilities",
-            "subQuestion": "system_capabilities_pain_points_features",
-            "path": "dataAPI.surveys.state_of_html.html2026.system_capabilities.system_capabilities_pain_points_features.freeform.allEditions.0.buckets.0.entity"
-          },
-          {
-            "name": "State of HTML 2026",
-            "url": "https://2026.stateofhtml.com/en-US/system_capabilities/#system_capabilities_pain_points",
-            "question": "system_capabilities",
-            "subQuestion": "system_capabilities_pain_points",
-            "path": "dataAPI.surveys.state_of_html.html2026.system_capabilities.system_capabilities_pain_points.freeform.allEditions.0.buckets.1.nestedBuckets.0.nestedBuckets.0.entity"
-          },
-          {
-            "name": "State of HTML 2026",
-            "url": "https://2026.stateofhtml.com/en-US/system_capabilities/#system_capabilities_features",
-            "question": "system_capabilities",
-            "subQuestion": "system_capabilities_features",
-            "path": "dataAPI.surveys.state_of_html.html2026.system_capabilities.system_capabilities_features.0.entity"
-          },
-          {
-            "name": "State of HTML 2026",
-            "url": "https://2026.stateofhtml.com/en-US/_all_features/#all_features",
-            "question": "_all_features",
-            "subQuestion": "all_features",
-            "path": "dataAPI.surveys.state_of_html.html2026._all_features.all_features.38.entity"
-          },
-          {
-            "name": "State of HTML 2025",
-            "url": "https://2025.stateofhtml.com/en-US/usage/#html_interoperability_features_features_only",
-            "question": "usage",
-            "subQuestion": "html_interoperability_features_features_only",
-            "path": "dataAPI.surveys.state_of_html.html2025.usage.html_interoperability_features_features_only.freeform.allEditions.0.buckets.8.entity"
-          },
-          {
-            "name": "State of HTML 2025",
-            "url": "https://2025.stateofhtml.com/en-US/usage/#html_interoperability_features",
-            "question": "usage",
-            "subQuestion": "html_interoperability_features",
-            "path": "dataAPI.surveys.state_of_html.html2025.usage.html_interoperability_features.freeform.allEditions.0.buckets.10.entity"
-          },
-          {
-            "name": "State of HTML 2025",
-            "url": "https://2025.stateofhtml.com/en-US/system_capabilities/#system_capabilities_pain_points_limitations_1",
-            "question": "system_capabilities",
-            "subQuestion": "system_capabilities_pain_points_limitations_1",
-            "path": "dataAPI.surveys.state_of_html.html2025.system_capabilities.system_capabilities_pain_points_limitations_1.freeform.allEditions.0.buckets.0.nestedBuckets.0.nestedBuckets.0.entity"
-          },
-          {
-            "name": "State of HTML 2025",
-            "url": "https://2025.stateofhtml.com/en-US/system_capabilities/#system_capabilities_pain_points_interop_issues_1",
-            "question": "system_capabilities",
-            "subQuestion": "system_capabilities_pain_points_interop_issues_1",
-            "path": "dataAPI.surveys.state_of_html.html2025.system_capabilities.system_capabilities_pain_points_interop_issues_1.freeform.allEditions.0.buckets.1.nestedBuckets.0.nestedBuckets.0.entity"
-          },
-          {
-            "name": "State of HTML 2025",
-            "url": "https://2025.stateofhtml.com/en-US/system_capabilities/#system_capabilities_pain_points_features",
-            "question": "system_capabilities",
-            "subQuestion": "system_capabilities_pain_points_features",
-            "path": "dataAPI.surveys.state_of_html.html2025.system_capabilities.system_capabilities_pain_points_features.freeform.allEditions.0.buckets.0.entity"
-          },
-          {
-            "name": "State of HTML 2025",
-            "url": "https://2025.stateofhtml.com/en-US/system_capabilities/#system_capabilities_pain_points",
-            "question": "system_capabilities",
-            "subQuestion": "system_capabilities_pain_points",
-            "path": "dataAPI.surveys.state_of_html.html2025.system_capabilities.system_capabilities_pain_points.freeform.allEditions.0.buckets.1.nestedBuckets.0.nestedBuckets.0.entity"
-          },
-          {
-            "name": "State of HTML 2025",
-            "url": "https://2025.stateofhtml.com/en-US/system_capabilities/#system_capabilities_features",
-            "question": "system_capabilities",
-            "subQuestion": "system_capabilities_features",
-            "path": "dataAPI.surveys.state_of_html.html2025.system_capabilities.system_capabilities_features.0.entity"
-          },
-          {
-            "name": "State of HTML 2025",
-            "url": "https://2025.stateofhtml.com/en-US/features/#all_features",
-            "question": "features",
-            "subQuestion": "all_features",
-            "path": "dataAPI.surveys.state_of_html.html2025.features.all_features.57.entity"
-          },
-          {
-            "name": "State of HTML 2025",
-            "url": "https://2025.stateofhtml.com/en-US/_all_features/#all_features",
-            "question": "_all_features",
-            "subQuestion": "all_features",
-            "path": "dataAPI.surveys.state_of_html.html2025._all_features.all_features.57.entity"
-          },
-          {
-            "name": "State of HTML 2024",
-            "url": "https://2024.stateofhtml.com/en-US/usage/#html_interoperability_features",
-            "question": "usage",
-            "subQuestion": "html_interoperability_features",
-            "path": "dataAPI.surveys.state_of_html.html2024.usage.html_interoperability_features.freeform.allEditions.0.buckets.14.entity"
-          },
-          {
-            "name": "State of HTML 2024",
-            "url": "https://2024.stateofhtml.com/en-US/features/#reading_list",
-            "question": "reading_list",
-            "subQuestion": "reading_list",
-            "path": "dataAPI.surveys.state_of_html.html2024.reading_list.reading_list.combined.allEditions.0.buckets.16.entity"
-          },
-          {
-            "name": "State of HTML 2024",
-            "url": "https://2024.stateofhtml.com/en-US/features/mobile-web-apps/#mobile_web_apps_features",
-            "question": "mobile_web_apps",
-            "subQuestion": "mobile_web_apps_features",
-            "path": "dataAPI.surveys.state_of_html.html2024.mobile_web_apps.mobile_web_apps_features.0.entity"
-          },
-          {
-            "name": "State of HTML 2024",
-            "url": "https://2024.stateofhtml.com/en-US/features/#all_features",
-            "question": "features",
-            "subQuestion": "all_features",
-            "path": "dataAPI.surveys.state_of_html.html2024.features.all_features.42.entity"
-          },
-          {
-            "name": "State of HTML 2023",
-            "url": "https://2023.stateofhtml.com/en-US/usage/#html_interoperability_features",
-            "question": "usage",
-            "subQuestion": "html_interoperability_features",
-            "path": "dataAPI.surveys.state_of_html.html2023.usage.html_interoperability_features.freeform.currentEdition.buckets.14.entity"
-          },
-          {
-            "name": "State of HTML 2023",
-            "url": "https://2023.stateofhtml.com/en-US/features/#reading_list",
-            "question": "reading_list",
-            "subQuestion": "reading_list",
-            "path": "dataAPI.surveys.state_of_html.html2023.reading_list.reading_list.responses.currentEdition.buckets.16.entity"
-          },
-          {
-            "name": "State of HTML 2023",
-            "url": "https://2023.stateofhtml.com/en-US/features/mobile-web-apps/#mobile_web_apps_features",
-            "question": "mobile_web_apps",
-            "subQuestion": "mobile_web_apps_features",
-            "path": "dataAPI.surveys.state_of_html.html2023.mobile_web_apps.mobile_web_apps_features.0.entity"
-          },
-          {
-            "name": "State of HTML 2023",
-            "url": "https://2023.stateofhtml.com/en-US/features/#all_features",
-            "question": "features",
-            "subQuestion": "all_features",
-            "path": "dataAPI.surveys.state_of_html.html2023.features.all_features.35.entity"
-          }
-        ],
-        "standards-positions": [
-          {
-            "vendor": "mozilla",
-            "url": "https://github.com/mozilla/standards-positions/issues/154",
-            "position": "negative",
-            "concerns": []
-          },
-          {
-            "vendor": "apple",
-            "url": "https://github.com/WebKit/standards-positions/issues/28",
-            "position": "oppose",
-            "concerns": [
-              "security"
-            ]
-          }
-        ],
-        "mdn-docs": [
-          {
-            "slug": "Web/API/Window/showOpenFilePicker",
-            "title": "Window: showOpenFilePicker() method",
-            "anchor": null,
-            "url": "https://developer.mozilla.org/docs/Web/API/Window/showOpenFilePicker"
-          },
-          {
-            "slug": "Web/API/Window/showDirectoryPicker",
-            "title": "Window: showDirectoryPicker() method",
-            "anchor": null,
-            "url": "https://developer.mozilla.org/docs/Web/API/Window/showDirectoryPicker"
-          },
-          {
-            "slug": "Web/API/Window/showSaveFilePicker",
-            "title": "Window: showSaveFilePicker() method",
-            "anchor": null,
-            "url": "https://developer.mozilla.org/docs/Web/API/Window/showSaveFilePicker"
-          },
-          {
-            "slug": "Web/API/File_System_API",
-            "title": "File System API",
-            "anchor": null,
-            "url": "https://developer.mozilla.org/docs/Web/API/File_System_API"
-          }
-        ],
-        "chrome-use-counters": {
-          "percentageOfPageLoad": 0.00004403,
-          "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/258"
+        "bugs": {
+          "chrome": [
+            "https://crbug.com/40276567",
+            "https://crbug.com/1115632",
+            "https://bugs.chromium.org/p/chromium/issues/detail?id=1153385",
+            "https://bugs.chromium.org/p/chromium/issues/detail?id=1253174",
+            "https://crbug.com/853326"
+          ],
+          "firefox": [
+            "https://bugzil.la/1246236",
+            "https://bugzil.la/1909237"
+          ]
         },
         "chrome-status": [
           {
@@ -577,18 +356,239 @@
             }
           }
         ],
-        "bugs": {
-          "chrome": [
-            "https://crbug.com/40276567",
-            "https://crbug.com/1115632",
-            "https://bugs.chromium.org/p/chromium/issues/detail?id=1153385",
-            "https://bugs.chromium.org/p/chromium/issues/detail?id=1253174",
-            "https://crbug.com/853326"
-          ],
-          "firefox": [
-            "https://bugzil.la/1246236",
-            "https://bugzil.la/1909237"
-          ]
+        "chrome-use-counters": {
+          "percentageOfPageLoad": 0.00005328,
+          "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/258"
+        },
+        "mdn-docs": [
+          {
+            "slug": "Web/API/Window/showOpenFilePicker",
+            "title": "Window: showOpenFilePicker() method",
+            "anchor": null,
+            "url": "https://developer.mozilla.org/docs/Web/API/Window/showOpenFilePicker"
+          },
+          {
+            "slug": "Web/API/Window/showDirectoryPicker",
+            "title": "Window: showDirectoryPicker() method",
+            "anchor": null,
+            "url": "https://developer.mozilla.org/docs/Web/API/Window/showDirectoryPicker"
+          },
+          {
+            "slug": "Web/API/Window/showSaveFilePicker",
+            "title": "Window: showSaveFilePicker() method",
+            "anchor": null,
+            "url": "https://developer.mozilla.org/docs/Web/API/Window/showSaveFilePicker"
+          },
+          {
+            "slug": "Web/API/File_System_API",
+            "title": "File System API",
+            "anchor": null,
+            "url": "https://developer.mozilla.org/docs/Web/API/File_System_API"
+          }
+        ],
+        "standards-positions": [
+          {
+            "vendor": "mozilla",
+            "url": "https://github.com/mozilla/standards-positions/issues/154",
+            "position": "negative",
+            "concerns": []
+          },
+          {
+            "vendor": "apple",
+            "url": "https://github.com/WebKit/standards-positions/issues/28",
+            "position": "oppose",
+            "concerns": [
+              "security"
+            ]
+          }
+        ],
+        "state-of-surveys": [
+          {
+            "name": "State of JS 2025",
+            "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
+            "question": "features",
+            "subQuestion": "browser_apis_pain_points",
+            "path": "dataAPI.surveys.state_of_js.js2025.features.browser_apis_pain_points.freeform.allEditions.1.buckets.1.nestedBuckets.0.nestedBuckets.0.nestedBuckets.0.entity"
+          },
+          {
+            "name": "State of JS 2024",
+            "url": "https://2024.stateofjs.com/en-US/features/#browser_apis_pain_points",
+            "question": "features",
+            "subQuestion": "browser_apis_pain_points",
+            "path": "dataAPI.surveys.state_of_js.js2024.features.browser_apis_pain_points.freeform.currentEdition.buckets.11.entity"
+          },
+          {
+            "name": "State of HTML 2026",
+            "url": "https://2026.stateofhtml.com/en-US/usage/#html_interoperability_features",
+            "question": "usage",
+            "subQuestion": "html_interoperability_features",
+            "path": "dataAPI.surveys.state_of_html.html2026.usage.html_interoperability_features.freeform.allEditions.1.buckets.4.entity"
+          },
+          {
+            "name": "State of HTML 2026",
+            "url": "https://2026.stateofhtml.com/en-US/usage/#html_interoperability_features_features_only",
+            "question": "usage",
+            "subQuestion": "html_interoperability_features_features_only",
+            "path": "dataAPI.surveys.state_of_html.html2026.usage.html_interoperability_features_features_only.freeform.allEditions.0.buckets.6.entity"
+          },
+          {
+            "name": "State of HTML 2026",
+            "url": "https://2026.stateofhtml.com/en-US/system_capabilities/#system_capabilities_features",
+            "question": "system_capabilities",
+            "subQuestion": "system_capabilities_features",
+            "path": "dataAPI.surveys.state_of_html.html2026.system_capabilities.system_capabilities_features.0.entity"
+          },
+          {
+            "name": "State of HTML 2026",
+            "url": "https://2026.stateofhtml.com/en-US/system_capabilities/#system_capabilities_pain_points",
+            "question": "system_capabilities",
+            "subQuestion": "system_capabilities_pain_points",
+            "path": "dataAPI.surveys.state_of_html.html2026.system_capabilities.system_capabilities_pain_points.freeform.allEditions.0.buckets.1.nestedBuckets.0.nestedBuckets.0.entity"
+          },
+          {
+            "name": "State of HTML 2026",
+            "url": "https://2026.stateofhtml.com/en-US/system_capabilities/#system_capabilities_pain_points_features",
+            "question": "system_capabilities",
+            "subQuestion": "system_capabilities_pain_points_features",
+            "path": "dataAPI.surveys.state_of_html.html2026.system_capabilities.system_capabilities_pain_points_features.freeform.allEditions.0.buckets.0.entity"
+          },
+          {
+            "name": "State of HTML 2026",
+            "url": "https://2026.stateofhtml.com/en-US/_all_features/#all_features",
+            "question": "_all_features",
+            "subQuestion": "all_features",
+            "path": "dataAPI.surveys.state_of_html.html2026._all_features.all_features.38.entity"
+          },
+          {
+            "name": "State of HTML 2025",
+            "url": "https://2025.stateofhtml.com/en-US/usage/#html_interoperability_features",
+            "question": "usage",
+            "subQuestion": "html_interoperability_features",
+            "path": "dataAPI.surveys.state_of_html.html2025.usage.html_interoperability_features.freeform.allEditions.0.buckets.10.entity"
+          },
+          {
+            "name": "State of HTML 2025",
+            "url": "https://2025.stateofhtml.com/en-US/usage/#html_interoperability_features_features_only",
+            "question": "usage",
+            "subQuestion": "html_interoperability_features_features_only",
+            "path": "dataAPI.surveys.state_of_html.html2025.usage.html_interoperability_features_features_only.freeform.allEditions.0.buckets.8.entity"
+          },
+          {
+            "name": "State of HTML 2025",
+            "url": "https://2025.stateofhtml.com/en-US/system_capabilities/#system_capabilities_features",
+            "question": "system_capabilities",
+            "subQuestion": "system_capabilities_features",
+            "path": "dataAPI.surveys.state_of_html.html2025.system_capabilities.system_capabilities_features.0.entity"
+          },
+          {
+            "name": "State of HTML 2025",
+            "url": "https://2025.stateofhtml.com/en-US/system_capabilities/#system_capabilities_pain_points",
+            "question": "system_capabilities",
+            "subQuestion": "system_capabilities_pain_points",
+            "path": "dataAPI.surveys.state_of_html.html2025.system_capabilities.system_capabilities_pain_points.freeform.allEditions.0.buckets.1.nestedBuckets.0.nestedBuckets.0.entity"
+          },
+          {
+            "name": "State of HTML 2025",
+            "url": "https://2025.stateofhtml.com/en-US/system_capabilities/#system_capabilities_pain_points_features",
+            "question": "system_capabilities",
+            "subQuestion": "system_capabilities_pain_points_features",
+            "path": "dataAPI.surveys.state_of_html.html2025.system_capabilities.system_capabilities_pain_points_features.freeform.allEditions.0.buckets.0.entity"
+          },
+          {
+            "name": "State of HTML 2025",
+            "url": "https://2025.stateofhtml.com/en-US/system_capabilities/#system_capabilities_pain_points_interop_issues_1",
+            "question": "system_capabilities",
+            "subQuestion": "system_capabilities_pain_points_interop_issues_1",
+            "path": "dataAPI.surveys.state_of_html.html2025.system_capabilities.system_capabilities_pain_points_interop_issues_1.freeform.allEditions.0.buckets.1.nestedBuckets.0.nestedBuckets.0.entity"
+          },
+          {
+            "name": "State of HTML 2025",
+            "url": "https://2025.stateofhtml.com/en-US/system_capabilities/#system_capabilities_pain_points_limitations_1",
+            "question": "system_capabilities",
+            "subQuestion": "system_capabilities_pain_points_limitations_1",
+            "path": "dataAPI.surveys.state_of_html.html2025.system_capabilities.system_capabilities_pain_points_limitations_1.freeform.allEditions.0.buckets.0.nestedBuckets.0.nestedBuckets.0.entity"
+          },
+          {
+            "name": "State of HTML 2025",
+            "url": "https://2025.stateofhtml.com/en-US/features/#all_features",
+            "question": "features",
+            "subQuestion": "all_features",
+            "path": "dataAPI.surveys.state_of_html.html2025.features.all_features.57.entity"
+          },
+          {
+            "name": "State of HTML 2025",
+            "url": "https://2025.stateofhtml.com/en-US/_all_features/#all_features",
+            "question": "_all_features",
+            "subQuestion": "all_features",
+            "path": "dataAPI.surveys.state_of_html.html2025._all_features.all_features.57.entity"
+          },
+          {
+            "name": "State of HTML 2024",
+            "url": "https://2024.stateofhtml.com/en-US/usage/#html_interoperability_features",
+            "question": "usage",
+            "subQuestion": "html_interoperability_features",
+            "path": "dataAPI.surveys.state_of_html.html2024.usage.html_interoperability_features.freeform.allEditions.0.buckets.14.entity"
+          },
+          {
+            "name": "State of HTML 2024",
+            "url": "https://2024.stateofhtml.com/en-US/features/#reading_list",
+            "question": "reading_list",
+            "subQuestion": "reading_list",
+            "path": "dataAPI.surveys.state_of_html.html2024.reading_list.reading_list.combined.allEditions.0.buckets.16.entity"
+          },
+          {
+            "name": "State of HTML 2024",
+            "url": "https://2024.stateofhtml.com/en-US/features/mobile-web-apps/#mobile_web_apps_features",
+            "question": "mobile_web_apps",
+            "subQuestion": "mobile_web_apps_features",
+            "path": "dataAPI.surveys.state_of_html.html2024.mobile_web_apps.mobile_web_apps_features.0.entity"
+          },
+          {
+            "name": "State of HTML 2024",
+            "url": "https://2024.stateofhtml.com/en-US/features/#all_features",
+            "question": "features",
+            "subQuestion": "all_features",
+            "path": "dataAPI.surveys.state_of_html.html2024.features.all_features.42.entity"
+          },
+          {
+            "name": "State of HTML 2023",
+            "url": "https://2023.stateofhtml.com/en-US/usage/#html_interoperability_features",
+            "question": "usage",
+            "subQuestion": "html_interoperability_features",
+            "path": "dataAPI.surveys.state_of_html.html2023.usage.html_interoperability_features.freeform.currentEdition.buckets.14.entity"
+          },
+          {
+            "name": "State of HTML 2023",
+            "url": "https://2023.stateofhtml.com/en-US/features/#reading_list",
+            "question": "reading_list",
+            "subQuestion": "reading_list",
+            "path": "dataAPI.surveys.state_of_html.html2023.reading_list.reading_list.responses.currentEdition.buckets.16.entity"
+          },
+          {
+            "name": "State of HTML 2023",
+            "url": "https://2023.stateofhtml.com/en-US/features/mobile-web-apps/#mobile_web_apps_features",
+            "question": "mobile_web_apps",
+            "subQuestion": "mobile_web_apps_features",
+            "path": "dataAPI.surveys.state_of_html.html2023.mobile_web_apps.mobile_web_apps_features.0.entity"
+          },
+          {
+            "name": "State of HTML 2023",
+            "url": "https://2023.stateofhtml.com/en-US/features/#all_features",
+            "question": "features",
+            "subQuestion": "all_features",
+            "path": "dataAPI.surveys.state_of_html.html2023.features.all_features.35.entity"
+          }
+        ],
+        "web-specs": [
+          {
+            "shortname": "file-system-access"
+          },
+          {
+            "shortname": "fs"
+          }
+        ],
+        "wpt": {
+          "url": "https://wpt.fyi/results?q=feature:file-system-access"
         }
       }
     ],
@@ -628,7 +628,7 @@
     "shortname": "prefetch",
     "specUrl": "https://wicg.github.io/nav-speculation/prefetch.html",
     "repo": "WICG/nav-speculation",
-    "collectedAt": "2026-11-30T00:18:20.867Z",
+    "collectedAt": "2026-12-07T00:17:26.538Z",
     "github": {
       "stars": 201,
       "forks": 45,
@@ -956,128 +956,31 @@
     "web_features_mapping": [
       "speculation-rules",
       {
-        "wpt": {
-          "url": "https://wpt.fyi/results?q=feature:speculation-rules"
-        },
-        "web-specs": [
-          {
-            "shortname": "fenced-frame"
-          },
-          {
-            "shortname": "html"
-          },
-          {
-            "shortname": "prerendering-revamped"
-          }
-        ],
-        "use-cases": [
-          {
-            "description": "My company has a web app in which users can create, edit, and save documents. The app's landing page is the documents list, from which users can open their documents in a proprietary editor in a new tab.\n\nThe editor has many features, so it loads and evaluates several megabytes of assets. Even with request & bytecode caching, loading and evaluating assets is pretty slow. \n\nWith the Speculation Rules API (specifically prerendering), I can start asset load and evaluation before a user opens their document, and then use the Broadcast Channel API to tell the prerendered page what document to open.",
-            "url": "https://github.com/web-platform-dx/developer-signals/issues/186#issuecomment-4209725860"
-          },
-          {
-            "description": "Intelligently prefetch pages using my existing, simple Rails-based stack without cumbersome SPA/ frontend framework dependencies. Unlike the existing prefetch it would be nice to not have to be careful around cache settings in order for this to work.",
-            "url": "https://github.com/web-platform-dx/developer-signals/issues/186#issuecomment-5331978273"
-          },
-          {
-            "description": "Improve performance for my web apps without resorting to SPA frameworks. Service Workers and Cache API have come a long way towards making MPA apps comparable to SPAs. Speculation rules will close the gap further while providing an ergonomical API.",
-            "url": "https://github.com/web-platform-dx/developer-signals/issues/186#issuecomment-5536607047"
-          },
-          {
-            "description": "My company's website Imagine.art is made up of several independently deployed Next.js apps served from one origin using Next.js Multi-Zones: a host app rewrites routes for each zone. Inside a zone/Next.js app, `<Link>` prefetches the next page's RSC payload, so navigation is instant. Between zones that isn't possible. Every switch is a full document navigation that goes through the host proxy, the target zone's middleware and a server render.\n\nWe use the Speculation Rules API to close that gap:\n\n- **Document rules with `href_matches`** prefetch each zone's root page as soon as a page links to it (`immediate`), and deeper zone pages on hover (`moderate`).\n- **Dynamically inserted list rules** cover platform switchers that navigate with `window.location.assign`, where there's no `<a>` to match.\n- **`Sec-Purpose: prefetch`** lets our middleware refuse prefetches that would refresh a session or rotate a single-use refresh token, so prefetching has no side effects on an authenticated app.\n\nIn Chromium the difference is dramatic. In our dev environment, a cross-zone navigation served from the prefetch gets its first byte in a few milliseconds and reaches DOMContentLoaded in about 60 ms, versus 2–4 s for the same navigation without it.",
-            "url": "https://github.com/web-platform-dx/developer-signals/issues/186#issuecomment-6169341695"
-          }
-        ],
-        "state-of-surveys": [
-          {
-            "name": "State of HTML 2026",
-            "url": "https://2026.stateofhtml.com/en-US/performance/#performance_pain_points_features",
-            "question": "performance",
-            "subQuestion": "performance_pain_points_features",
-            "path": "dataAPI.surveys.state_of_html.html2026.performance.performance_pain_points_features.freeform.allEditions.0.buckets.1.nestedBuckets.0.entity"
-          },
-          {
-            "name": "State of HTML 2026",
-            "url": "https://2026.stateofhtml.com/en-US/performance/#performance_pain_points",
-            "question": "performance",
-            "subQuestion": "performance_pain_points",
-            "path": "dataAPI.surveys.state_of_html.html2026.performance.performance_pain_points.freeform.allEditions.0.buckets.0.nestedBuckets.1.nestedBuckets.0.entity"
-          },
-          {
-            "name": "State of HTML 2026",
-            "url": "https://2026.stateofhtml.com/en-US/performance/#performance_features",
-            "question": "performance",
-            "subQuestion": "performance_features",
-            "path": "dataAPI.surveys.state_of_html.html2026.performance.performance_features.4.entity"
-          },
-          {
-            "name": "State of HTML 2026",
-            "url": "https://2026.stateofhtml.com/en-US/_all_features/#all_features",
-            "question": "_all_features",
-            "subQuestion": "all_features",
-            "path": "dataAPI.surveys.state_of_html.html2026._all_features.all_features.27.entity"
-          },
-          {
-            "name": "State of HTML 2025",
-            "url": "https://2025.stateofhtml.com/en-US/performance/#performance_pain_points_features",
-            "question": "performance",
-            "subQuestion": "performance_pain_points_features",
-            "path": "dataAPI.surveys.state_of_html.html2025.performance.performance_pain_points_features.freeform.allEditions.0.buckets.1.nestedBuckets.0.entity"
-          },
-          {
-            "name": "State of HTML 2025",
-            "url": "https://2025.stateofhtml.com/en-US/performance/#performance_pain_points",
-            "question": "performance",
-            "subQuestion": "performance_pain_points",
-            "path": "dataAPI.surveys.state_of_html.html2025.performance.performance_pain_points.freeform.allEditions.0.buckets.0.nestedBuckets.1.nestedBuckets.0.entity"
-          },
-          {
-            "name": "State of HTML 2025",
-            "url": "https://2025.stateofhtml.com/en-US/performance/#performance_features",
-            "question": "performance",
-            "subQuestion": "performance_features",
-            "path": "dataAPI.surveys.state_of_html.html2025.performance.performance_features.6.entity"
-          },
-          {
-            "name": "State of HTML 2025",
-            "url": "https://2025.stateofhtml.com/en-US/features/#all_features",
-            "question": "features",
-            "subQuestion": "all_features",
-            "path": "dataAPI.surveys.state_of_html.html2025.features.all_features.41.entity"
-          },
-          {
-            "name": "State of HTML 2025",
-            "url": "https://2025.stateofhtml.com/en-US/_all_features/#all_features",
-            "question": "_all_features",
-            "subQuestion": "all_features",
-            "path": "dataAPI.surveys.state_of_html.html2025._all_features.all_features.41.entity"
-          }
-        ],
-        "standards-positions": [
-          {
-            "vendor": "mozilla",
-            "url": "https://github.com/mozilla/standards-positions/issues/620",
-            "position": "neutral",
-            "concerns": [
-              "complexity"
-            ]
-          }
-        ],
-        "mdn-docs": [
-          {
-            "slug": "Web/API/Speculation_Rules_API",
-            "title": "Speculation Rules API",
-            "anchor": null,
-            "url": "https://developer.mozilla.org/docs/Web/API/Speculation_Rules_API"
-          }
-        ],
-        "developer-signals": {
-          "url": "https://github.com/web-platform-dx/developer-signals/issues/186",
-          "votes": 36
-        },
-        "chrome-use-counters": {
-          "percentageOfPageLoad": 0.12697462,
-          "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/317"
+        "bugs": {
+          "chrome": [
+            "https://issues.chromium.org/issues/346555939",
+            "https://issues.chromium.org/issues/40170951",
+            "https://g-issues.chromium.org/issues/510022186",
+            "https://issues.chromium.org/u/1/issues/428500219",
+            "https://issues.chromium.org/issues/440387014",
+            "https://crbug.com/40287486",
+            "https://issues.chromium.org/issues/372053392",
+            "https://issues.chromium.org/issues/381687257",
+            "https://bugs.chromium.org/p/chromium/issues/detail?id=1517696",
+            "https://issues.chromium.org/issues/40234240",
+            "https://bugs.chromium.org/p/chromium/issues/detail?id=1406595",
+            "https://bugs.chromium.org/p/chromium/issues/detail?id=1355146",
+            "https://bugs.chromium.org/p/chromium/issues/detail?id=1371522",
+            "https://crbug.com/1366940"
+          ],
+          "firefox": [
+            "https://bugzil.la/1969396",
+            "https://bugzil.la/1969838",
+            "https://bugzil.la/2020702"
+          ],
+          "firefox_android": [
+            "https://bugzil.la/1969838"
+          ]
         },
         "chrome-status": [
           {
@@ -1325,31 +1228,128 @@
             }
           }
         ],
-        "bugs": {
-          "chrome": [
-            "https://issues.chromium.org/issues/346555939",
-            "https://issues.chromium.org/issues/40170951",
-            "https://g-issues.chromium.org/issues/510022186",
-            "https://issues.chromium.org/u/1/issues/428500219",
-            "https://issues.chromium.org/issues/440387014",
-            "https://crbug.com/40287486",
-            "https://issues.chromium.org/issues/372053392",
-            "https://issues.chromium.org/issues/381687257",
-            "https://bugs.chromium.org/p/chromium/issues/detail?id=1517696",
-            "https://issues.chromium.org/issues/40234240",
-            "https://bugs.chromium.org/p/chromium/issues/detail?id=1406595",
-            "https://bugs.chromium.org/p/chromium/issues/detail?id=1355146",
-            "https://bugs.chromium.org/p/chromium/issues/detail?id=1371522",
-            "https://crbug.com/1366940"
-          ],
-          "firefox": [
-            "https://bugzil.la/1969396",
-            "https://bugzil.la/1969838",
-            "https://bugzil.la/2020702"
-          ],
-          "firefox_android": [
-            "https://bugzil.la/1969838"
-          ]
+        "chrome-use-counters": {
+          "percentageOfPageLoad": 0.1132583,
+          "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/317"
+        },
+        "developer-signals": {
+          "url": "https://github.com/web-platform-dx/developer-signals/issues/186",
+          "votes": 36
+        },
+        "mdn-docs": [
+          {
+            "slug": "Web/API/Speculation_Rules_API",
+            "title": "Speculation Rules API",
+            "anchor": null,
+            "url": "https://developer.mozilla.org/docs/Web/API/Speculation_Rules_API"
+          }
+        ],
+        "standards-positions": [
+          {
+            "vendor": "mozilla",
+            "url": "https://github.com/mozilla/standards-positions/issues/620",
+            "position": "neutral",
+            "concerns": [
+              "complexity"
+            ]
+          }
+        ],
+        "state-of-surveys": [
+          {
+            "name": "State of HTML 2026",
+            "url": "https://2026.stateofhtml.com/en-US/performance/#performance_features",
+            "question": "performance",
+            "subQuestion": "performance_features",
+            "path": "dataAPI.surveys.state_of_html.html2026.performance.performance_features.4.entity"
+          },
+          {
+            "name": "State of HTML 2026",
+            "url": "https://2026.stateofhtml.com/en-US/performance/#performance_pain_points",
+            "question": "performance",
+            "subQuestion": "performance_pain_points",
+            "path": "dataAPI.surveys.state_of_html.html2026.performance.performance_pain_points.freeform.allEditions.0.buckets.0.nestedBuckets.1.nestedBuckets.0.entity"
+          },
+          {
+            "name": "State of HTML 2026",
+            "url": "https://2026.stateofhtml.com/en-US/performance/#performance_pain_points_features",
+            "question": "performance",
+            "subQuestion": "performance_pain_points_features",
+            "path": "dataAPI.surveys.state_of_html.html2026.performance.performance_pain_points_features.freeform.allEditions.0.buckets.1.nestedBuckets.0.entity"
+          },
+          {
+            "name": "State of HTML 2026",
+            "url": "https://2026.stateofhtml.com/en-US/_all_features/#all_features",
+            "question": "_all_features",
+            "subQuestion": "all_features",
+            "path": "dataAPI.surveys.state_of_html.html2026._all_features.all_features.27.entity"
+          },
+          {
+            "name": "State of HTML 2025",
+            "url": "https://2025.stateofhtml.com/en-US/performance/#performance_features",
+            "question": "performance",
+            "subQuestion": "performance_features",
+            "path": "dataAPI.surveys.state_of_html.html2025.performance.performance_features.6.entity"
+          },
+          {
+            "name": "State of HTML 2025",
+            "url": "https://2025.stateofhtml.com/en-US/performance/#performance_pain_points",
+            "question": "performance",
+            "subQuestion": "performance_pain_points",
+            "path": "dataAPI.surveys.state_of_html.html2025.performance.performance_pain_points.freeform.allEditions.0.buckets.0.nestedBuckets.1.nestedBuckets.0.entity"
+          },
+          {
+            "name": "State of HTML 2025",
+            "url": "https://2025.stateofhtml.com/en-US/performance/#performance_pain_points_features",
+            "question": "performance",
+            "subQuestion": "performance_pain_points_features",
+            "path": "dataAPI.surveys.state_of_html.html2025.performance.performance_pain_points_features.freeform.allEditions.0.buckets.1.nestedBuckets.0.entity"
+          },
+          {
+            "name": "State of HTML 2025",
+            "url": "https://2025.stateofhtml.com/en-US/features/#all_features",
+            "question": "features",
+            "subQuestion": "all_features",
+            "path": "dataAPI.surveys.state_of_html.html2025.features.all_features.41.entity"
+          },
+          {
+            "name": "State of HTML 2025",
+            "url": "https://2025.stateofhtml.com/en-US/_all_features/#all_features",
+            "question": "_all_features",
+            "subQuestion": "all_features",
+            "path": "dataAPI.surveys.state_of_html.html2025._all_features.all_features.41.entity"
+          }
+        ],
+        "use-cases": [
+          {
+            "description": "My company has a web app in which users can create, edit, and save documents. The app's landing page is the documents list, from which users can open their documents in a proprietary editor in a new tab.\n\nThe editor has many features, so it loads and evaluates several megabytes of assets. Even with request & bytecode caching, loading and evaluating assets is pretty slow. \n\nWith the Speculation Rules API (specifically prerendering), I can start asset load and evaluation before a user opens their document, and then use the Broadcast Channel API to tell the prerendered page what document to open.",
+            "url": "https://github.com/web-platform-dx/developer-signals/issues/186#issuecomment-4209725860"
+          },
+          {
+            "description": "Intelligently prefetch pages using my existing, simple Rails-based stack without cumbersome SPA/ frontend framework dependencies. Unlike the existing prefetch it would be nice to not have to be careful around cache settings in order for this to work.",
+            "url": "https://github.com/web-platform-dx/developer-signals/issues/186#issuecomment-5331978273"
+          },
+          {
+            "description": "Improve performance for my web apps without resorting to SPA frameworks. Service Workers and Cache API have come a long way towards making MPA apps comparable to SPAs. Speculation rules will close the gap further while providing an ergonomical API.",
+            "url": "https://github.com/web-platform-dx/developer-signals/issues/186#issuecomment-5536607047"
+          },
+          {
+            "description": "My company's website Imagine.art is made up of several independently deployed Next.js apps served from one origin using Next.js Multi-Zones: a host app rewrites routes for each zone. Inside a zone/Next.js app, `<Link>` prefetches the next page's RSC payload, so navigation is instant. Between zones that isn't possible. Every switch is a full document navigation that goes through the host proxy, the target zone's middleware and a server render.\n\nWe use the Speculation Rules API to close that gap:\n\n- **Document rules with `href_matches`** prefetch each zone's root page as soon as a page links to it (`immediate`), and deeper zone pages on hover (`moderate`).\n- **Dynamically inserted list rules** cover platform switchers that navigate with `window.location.assign`, where there's no `<a>` to match.\n- **`Sec-Purpose: prefetch`** lets our middleware refuse prefetches that would refresh a session or rotate a single-use refresh token, so prefetching has no side effects on an authenticated app.\n\nIn Chromium the difference is dramatic. In our dev environment, a cross-zone navigation served from the prefetch gets its first byte in a few milliseconds and reaches DOMContentLoaded in about 60 ms, versus 2–4 s for the same navigation without it.",
+            "url": "https://github.com/web-platform-dx/developer-signals/issues/186#issuecomment-6169341695"
+          }
+        ],
+        "web-specs": [
+          {
+            "shortname": "fenced-frame"
+          },
+          {
+            "shortname": "html"
+          },
+          {
+            "shortname": "prerendering-revamped"
+          }
+        ],
+        "wpt": {
+          "url": "https://wpt.fyi/results?q=feature:speculation-rules"
         }
       }
     ],
@@ -1389,7 +1389,7 @@
     "shortname": "scheduling-apis",
     "specUrl": "https://wicg.github.io/scheduling-apis/",
     "repo": "WICG/scheduling-apis",
-    "collectedAt": "2026-11-30T00:18:22.589Z",
+    "collectedAt": "2026-12-07T00:17:29.128Z",
     "github": {
       "stars": 924,
       "forks": 48,
@@ -1651,46 +1651,14 @@
     "web_features_mapping": [
       "scheduler",
       {
-        "wpt": {
-          "url": "https://wpt.fyi/results?q=feature:scheduler"
-        },
-        "web-specs": [
-          {
-            "shortname": "scheduling-apis"
-          }
-        ],
-        "state-of-surveys": [
-          {
-            "name": "State of JS 2025",
-            "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
-            "question": "features",
-            "subQuestion": "browser_api_features",
-            "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.1.buckets.15.entity"
-          }
-        ],
-        "standards-positions": [
-          {
-            "vendor": "mozilla",
-            "url": "https://github.com/mozilla/standards-positions/issues/546",
-            "position": "positive",
-            "concerns": []
-          }
-        ],
-        "mdn-docs": [
-          {
-            "slug": "Web/API/Prioritized_Task_Scheduling_API",
-            "title": "Prioritized Task Scheduling API",
-            "anchor": null,
-            "url": "https://developer.mozilla.org/docs/Web/API/Prioritized_Task_Scheduling_API"
-          }
-        ],
-        "developer-signals": {
-          "url": "https://github.com/web-platform-dx/developer-signals/issues/254",
-          "votes": 26
-        },
-        "chrome-use-counters": {
-          "percentageOfPageLoad": 0.13047393,
-          "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/118"
+        "bugs": {
+          "chrome": [
+            "https://bugs.chromium.org/p/chromium/issues/detail?id=979020",
+            "https://bugs.chromium.org/p/chromium/issues/detail?id=979017"
+          ],
+          "firefox": [
+            "https://bugzil.la/1966997"
+          ]
         },
         "chrome-status": [
           {
@@ -1727,14 +1695,46 @@
             }
           }
         ],
-        "bugs": {
-          "chrome": [
-            "https://bugs.chromium.org/p/chromium/issues/detail?id=979020",
-            "https://bugs.chromium.org/p/chromium/issues/detail?id=979017"
-          ],
-          "firefox": [
-            "https://bugzil.la/1966997"
-          ]
+        "chrome-use-counters": {
+          "percentageOfPageLoad": 0.12165307,
+          "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/118"
+        },
+        "developer-signals": {
+          "url": "https://github.com/web-platform-dx/developer-signals/issues/254",
+          "votes": 26
+        },
+        "mdn-docs": [
+          {
+            "slug": "Web/API/Prioritized_Task_Scheduling_API",
+            "title": "Prioritized Task Scheduling API",
+            "anchor": null,
+            "url": "https://developer.mozilla.org/docs/Web/API/Prioritized_Task_Scheduling_API"
+          }
+        ],
+        "standards-positions": [
+          {
+            "vendor": "mozilla",
+            "url": "https://github.com/mozilla/standards-positions/issues/546",
+            "position": "positive",
+            "concerns": []
+          }
+        ],
+        "state-of-surveys": [
+          {
+            "name": "State of JS 2025",
+            "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
+            "question": "features",
+            "subQuestion": "browser_api_features",
+            "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.1.buckets.15.entity"
+          }
+        ],
+        "web-specs": [
+          {
+            "shortname": "scheduling-apis"
+          }
+        ],
+        "wpt": {
+          "url": "https://wpt.fyi/results?q=feature:scheduler"
         }
       }
     ],
