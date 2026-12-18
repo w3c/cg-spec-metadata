@@ -3,7 +3,7 @@
     "shortname": "file-system-access",
     "specUrl": "https://wicg.github.io/file-system-access/",
     "repo": "WICG/file-system-access",
-    "collectedAt": "2026-12-07T00:17:25.110Z",
+    "collectedAt": "2026-12-14T00:19:41.422Z",
     "github": {
       "stars": 800,
       "forks": 72,
@@ -357,7 +357,7 @@
           }
         ],
         "chrome-use-counters": {
-          "percentageOfPageLoad": 0.00005328,
+          "percentageOfPageLoad": 0.00004486,
           "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/258"
         },
         "mdn-docs": [
@@ -628,7 +628,7 @@
     "shortname": "prefetch",
     "specUrl": "https://wicg.github.io/nav-speculation/prefetch.html",
     "repo": "WICG/nav-speculation",
-    "collectedAt": "2026-12-07T00:17:26.538Z",
+    "collectedAt": "2026-12-14T00:19:43.245Z",
     "github": {
       "stars": 201,
       "forks": 45,
@@ -1229,7 +1229,7 @@
           }
         ],
         "chrome-use-counters": {
-          "percentageOfPageLoad": 0.1132583,
+          "percentageOfPageLoad": 0.12966631,
           "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/317"
         },
         "developer-signals": {
@@ -1389,9 +1389,9 @@
     "shortname": "scheduling-apis",
     "specUrl": "https://wicg.github.io/scheduling-apis/",
     "repo": "WICG/scheduling-apis",
-    "collectedAt": "2026-12-07T00:17:29.128Z",
+    "collectedAt": "2026-12-14T00:19:44.847Z",
     "github": {
-      "stars": 924,
+      "stars": 925,
       "forks": 48,
       "openIssues": 29,
       "openPRs": 2,
@@ -1696,7 +1696,7 @@
           }
         ],
         "chrome-use-counters": {
-          "percentageOfPageLoad": 0.12165307,
+          "percentageOfPageLoad": 0.13639269,
           "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/118"
         },
         "developer-signals": {
