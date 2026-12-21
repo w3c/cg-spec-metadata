@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "shortname": "prefetch",
-  "collectedAt": "2026-12-14T00:19:43.245Z",
+  "collectedAt": "2026-12-21T00:14:53.946Z",
   "specUrl": "https://wicg.github.io/nav-speculation/prefetch.html",
   "lastEdited": {
     "date": "2026-11-06",
@@ -35,8 +35,8 @@
     "lastCommitDate": "2026-11-06"
   },
   "wpt": {
-    "tests": 227,
-    "subtests": 270,
+    "tests": 229,
+    "subtests": 294,
     "url": "https://wpt.fyi/results?q=feature:speculation-rules"
   },
   "developerSignals": {
