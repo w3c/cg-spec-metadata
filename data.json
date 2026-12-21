@@ -3,14 +3,14 @@
     "shortname": "file-system-access",
     "specUrl": "https://wicg.github.io/file-system-access/",
     "repo": "WICG/file-system-access",
-    "collectedAt": "2026-12-14T00:19:41.422Z",
+    "collectedAt": "2026-12-21T00:14:52.488Z",
     "github": {
       "stars": 800,
       "forks": 72,
-      "openIssues": 93,
+      "openIssues": 94,
       "openPRs": 9,
-      "closedPRs": 135,
-      "lastCommitDate": "2025-10-10T14:22:22Z"
+      "closedPRs": 138,
+      "lastCommitDate": "2026-12-18T20:46:09Z"
     },
     "mozilla": {
       "issue": "https://github.com/mozilla/standards-positions/issues/154",
@@ -357,7 +357,7 @@
           }
         ],
         "chrome-use-counters": {
-          "percentageOfPageLoad": 0.00004486,
+          "percentageOfPageLoad": 0.00005021,
           "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/258"
         },
         "mdn-docs": [
@@ -403,6 +403,13 @@
           }
         ],
         "state-of-surveys": [
+          {
+            "name": "State of JS 2026",
+            "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+            "question": "features",
+            "subQuestion": "browser_apis_pain_points",
+            "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.1.nestedBuckets.0.nestedBuckets.0.nestedBuckets.0.entity"
+          },
           {
             "name": "State of JS 2025",
             "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
@@ -594,25 +601,25 @@
     ],
     "wpt": {
       "hasResults": true,
-      "tests": 10,
-      "subtests": 163,
+      "tests": 14,
+      "subtests": 207,
       "runs": 4
     },
-    "substantiveContributionsLastYear": 0,
+    "substantiveContributionsLastYear": 1,
     "contributions": {
       "substantive": {
-        "contributions": 47,
+        "contributions": 49,
         "contributors": 3
       },
       "nonSubstantive": {
         "contributions": 5,
         "contributors": 5
       },
-      "substantiveChangesLastYear": 0,
-      "substantiveContributorsLastYear": 0
+      "substantiveChangesLastYear": 2,
+      "substantiveContributorsLastYear": 1
     },
     "lastEdited": {
-      "date": "2025-10-10",
+      "date": "2026-12-18",
       "source": "http-last-modified"
     },
     "w3cGroup": {
@@ -628,11 +635,11 @@
     "shortname": "prefetch",
     "specUrl": "https://wicg.github.io/nav-speculation/prefetch.html",
     "repo": "WICG/nav-speculation",
-    "collectedAt": "2026-12-14T00:19:43.245Z",
+    "collectedAt": "2026-12-21T00:14:53.946Z",
     "github": {
       "stars": 201,
       "forks": 45,
-      "openIssues": 43,
+      "openIssues": 44,
       "openPRs": 7,
       "closedPRs": 251,
       "lastCommitDate": "2026-11-06T09:19:39Z"
@@ -1229,7 +1236,7 @@
           }
         ],
         "chrome-use-counters": {
-          "percentageOfPageLoad": 0.12966631,
+          "percentageOfPageLoad": 0.11862071,
           "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/317"
         },
         "developer-signals": {
@@ -1355,8 +1362,8 @@
     ],
     "wpt": {
       "hasResults": true,
-      "tests": 227,
-      "subtests": 270,
+      "tests": 229,
+      "subtests": 294,
       "runs": 4
     },
     "substantiveContributionsLastYear": 2,
@@ -1389,7 +1396,7 @@
     "shortname": "scheduling-apis",
     "specUrl": "https://wicg.github.io/scheduling-apis/",
     "repo": "WICG/scheduling-apis",
-    "collectedAt": "2026-12-14T00:19:44.847Z",
+    "collectedAt": "2026-12-21T00:14:55.385Z",
     "github": {
       "stars": 925,
       "forks": 48,
@@ -1696,7 +1703,7 @@
           }
         ],
         "chrome-use-counters": {
-          "percentageOfPageLoad": 0.13639269,
+          "percentageOfPageLoad": 0.13211934,
           "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/118"
         },
         "developer-signals": {
